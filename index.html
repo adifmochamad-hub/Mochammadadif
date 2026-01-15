@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Mochammad Adif</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .info-item {
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #3498db;
+            border-radius: 5px;
+        }
+
+        .info-item strong {
+            display: block;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mochammad Adif</h1>
+        <p>Siswa SMKN Pasirian | Generasi 2006</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Nama saya <strong>Mochammad Adif</strong>. Saya adalah seorang pelajar yang saat ini sedang menempuh pendidikan di <strong>SMKN Pasirian</strong>. Saya lahir pada tahun 2006 dan memiliki semangat tinggi untuk terus belajar dan berkembang di dunia pendidikan maupun profesional.</p>
+        </section>
+
+        <section id="details" style="margin-top: 40px;">
+            <h2>Informasi Pribadi</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Tahun Lahir</strong>
+                    2006
+                </div>
+                <div class="info-item">
+                    <strong>Sekolah</strong>
+                    SMKN Pasirian
+                </div>
+                <div class="info-item">
+                    <strong>Alamat</strong>
+                    Candipuro, Kab. Lumajang
+                </div>
+                <div class="info-item">
+                    <strong>Status</strong>
+                    Pelajar Aktif
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2024 Mochammad Adif. Dibuat dengan semangat.
+    </footer>
+
+</body>
+</html>
